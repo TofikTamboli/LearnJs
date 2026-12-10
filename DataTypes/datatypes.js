@@ -5,11 +5,11 @@
 // Primitive data type ek aisa data jisko hum dircetly copy kar sakte hai 
 // e.g--- Number,string,boolean,null,bigint,undefined 
 
-// let a = 12;
-// let b = a;
+let A = 12;
+let b = A;
 
-// a = a + 2;
-// console.log(a);
+a = a + 2;
+console.log(a);
 
 
 // ======= Refrance Data Type ============
@@ -18,12 +18,12 @@
 // e.g---- {}, [], ()
 
 
-// let a = [1,2,3];
-// let b = a;
+let C = [1,2,3];
+let D = C;
 
-// b.pop(2);
+D.pop(2);
 
-// console.log(a);
+console.log(a);
 
 
 
